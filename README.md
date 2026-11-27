@@ -1,3 +1,4 @@
+- [PenGPT](https://greydanus.github.io/2026/11/12/pengpt/)
 - [13ft](https://github.com/wasi-master/13ft)
 - [MirrorProxy](https://github.com/inbjo/MirrorProxy)
 - [app-monitor](https://github.com/jcranokc/app-monitor)
