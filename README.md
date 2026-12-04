@@ -1,3 +1,4 @@
+- [cablepeek](https://github.com/diegobruegger-prog/cablepeek)
 - [Trace](https://github.com/lxyeternal/Trace)
 - [PenGPT](https://greydanus.github.io/2026/11/12/pengpt/)
 - [13ft](https://github.com/wasi-master/13ft)
