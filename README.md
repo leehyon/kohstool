@@ -1,3 +1,4 @@
+- [weavon/weavon](https://github.com/weavon/weavon)
 - [cablepeek](https://github.com/diegobruegger-prog/cablepeek)
 - [Trace](https://github.com/lxyeternal/Trace)
 - [PenGPT](https://greydanus.github.io/2026/11/12/pengpt/)
