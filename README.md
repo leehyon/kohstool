@@ -1,3 +1,4 @@
+- [ixiehao/ezNTFS](https://github.com/ixiehao/ezNTFS)
 - [jordond/dfdu](https://github.com/jordond/dfdu)
 - [weavon/weavon](https://github.com/weavon/weavon)
 - [cablepeek](https://github.com/diegobruegger-prog/cablepeek)
