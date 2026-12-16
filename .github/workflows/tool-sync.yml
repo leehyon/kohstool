@@ -107,11 +107,15 @@ jobs:
         # ones cluster 0-300B. 500B sits in the empty gap between them.
         run: |
           set -euo pipefail
+          # The validator lives in the guide repository's guide_pipeline
+          # package, so run it from that checkout — same as process_changes.py,
+          # which gets its directory on sys.path as the script's own.
+          cd kohstool-guide
           python -m guide_pipeline.validate \
-            --data kohstool-guide/data.json \
-            --manifest kohstool-guide/.last_run.json \
+            --data data.json \
+            --manifest .last_run.json \
             --min-bytes 500 \
-            --guide-root kohstool-guide
+            --guide-root .
 
       - name: Upload data.json artifact
         uses: actions/upload-artifact@v4
@@ -182,7 +186,8 @@ jobs:
           set -euo pipefail
           cd tools
           npm ci
-          npm run build:data -- artifact/data.json
+          # The artifact is downloaded to the workspace root, one level up.
+          npm run build:data -- ../artifact/data.json
 
       - name: Commit and push site update
         run: |
