@@ -1,3 +1,4 @@
+- [anarlog](https://github.com/fastrepl/anarlog)
 - [MacOptimizer](https://github.com/ddlmanus/MacOptimizer)
 - [apple-design-skill](https://github.com/dickwu/apple-design-skill)
 - [Noda](https://github.com/woodti/noda)
