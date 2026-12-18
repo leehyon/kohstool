@@ -1,3 +1,4 @@
+- [Token Tracker](https://www.tokentracker.cc/)
 - [Shortcast](https://github.com/mutonby/shortcast)
 - [Portable Markdown](https://portablemarkdown.com/)
 - [drawio-skill](https://github.com/Agents365-ai/drawio-skill)
