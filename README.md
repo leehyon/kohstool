@@ -1,3 +1,4 @@
+- [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)
 - [Say Sans](https://adam.am/saysans/)
 - [Token Tracker](https://www.tokentracker.cc/)
 - [Shortcast](https://github.com/mutonby/shortcast)
